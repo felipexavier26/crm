@@ -20,6 +20,9 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'tax_id',       
+        'trade_name', 
+        'legal_name', 
     ];
 
     /**
